@@ -70,7 +70,7 @@ The Game and User classes have a one-to-one association where each game session 
 
 The target audience for this application are aspiring entrepreneurs and gamers as this application is designed with entertainment, experience, and education in mind.
 
-<img width="1686" height="483" alt="image" src="https://github.com/user-attachments/assets/aec93497-a8a1-4473-b7c4-ec48b9c9f7ef" />
+
 
 ### Goals:
 
