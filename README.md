@@ -47,7 +47,7 @@ Its methods, start_game(), next_round(), next_day(), and check_game_over(), cont
 
 User class - represents the player responsible for managing the shop and making decisions. Its attributes include the player’s name, balance, savings, debt, personal expenses, shop expenses, and debt status.
 
-Its methods, restock(), hire(), fire(), change_price(), save_money(), and pay_debt(), allow the player to perform different activities throughout the game.
+Its methods, restock(), hire(), fire(), change_price(), save_money(), and pay_debt(), choose_action(), allow the player to perform different activities throughout the game.
 
 Shop class - represents the business managed by the player. Its attributes include the shop’s name, operational status, owner, list of employees, list of stock items, total revenue, and total expenses.
 
