@@ -31,10 +31,15 @@ At the end of each day, the user must pay expenses associated with running the s
 The game is expected to output the following:
 
 The user’s current balance, savings, and debt
+
 The shop’s available inventory, item prices, and quantities
+
 The shop’s current employees and their salaries
+
 Revenue generated
+
 The user’s current day, round, and personal expenses.
+
 The game’s final outcome based on player’s financial performance
 
 Game class - manages overall progression and execution of the simulation. Its attributes is_running, current_user, current_round, max_rounds, current_day, and max_days keep track of the game’s current state, which includes the active player and the remaining rounds and days.
