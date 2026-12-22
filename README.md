@@ -3,7 +3,7 @@
 
 ## Project Proposal Template:
 cvbbbc
-### Project Title or Name of the Application	: [program name]
+### Project Title or Name of the Application	: Bunkin’ Burgers
 ### Section			   	      : 9-Sodium
 ### Group Members			    : Abrojena, Ancheta, Santos
 ### Date (Proposal Date)  : December 22, 2026
