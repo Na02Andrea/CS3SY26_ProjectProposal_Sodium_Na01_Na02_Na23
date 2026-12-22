@@ -77,7 +77,9 @@ The target audience for this application are aspiring entrepreneurs and gamers a
 Long-term outcomes of our project include developing an interactive program that introduces users to fundamental principles of financial management, and to encourage responsible financial decision-making and develop a basic understanding of business operations through engaging gameplay experience.
 
 Objective 1: Develop an engaging shop management simulation that allows users to experience challenges of running a business.
+
 Objective 2: Introduce users to basic financial management by using concepts such as budgeting, saving, and managing debts.
+
 Objective 3: Provide aspiring entrepreneurs with a simplified simulation of business operations, allowing them to practice making decisions related to management, pricing, and daily expenses before exploring real-world entrepreneurship.
 
 
