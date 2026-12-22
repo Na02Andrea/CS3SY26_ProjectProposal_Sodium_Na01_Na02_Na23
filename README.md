@@ -19,7 +19,14 @@ cvbbbc
 
 - - -
 
-will be a game where the user can simulate running a shop. It follows the narrative of a person who is left to manage their friend's shop for 5 days while the friend is away on vacation. Throughout this period, the player has to manage personal expenses and balance business operations to avoid being in debt. The game aims to provide an interactive and entertaining environment where players can experience managing finances through simulation. Through it, players can develop an understanding of financial responsibility and decision-making. The game consists of five days that are split into five rounds representing different periods of the day. The user starts at day 1 with a set amount of money. During every round, except the third, the user must choose exactly one activity. These activities include restocking, hiring, firing, changing prices, saving, or paying outstanding debts. The third round is dedicated to operating the shop, during which employees sell available items to customers. When a user chooses to restock, hire, fire, or change prices, they can choose which item/person/supplier to do it to/with (e.g. amongst 5 employees, they can fire the employee named "Bob"). At the end of each day, the user must pay expenses associated with running the shop and maintaining personal needs such as electricity bills and groceries. If the user remains in debt for three consecutive days, the game ends. Otherwise, they continue to manage the shop until the game is completed.
+Bunkin’ Burgers will be a game where the user can simulate running a shop. It follows the narrative of a person who is left to manage their friend's shop for 5 days while the friend is away on vacation. 
+
+Throughout this period, the player has to manage personal expenses and balance business operations to avoid being in debt. The game aims to provide an interactive and entertaining environment where players can experience managing finances through simulation. Through it, players can develop an understanding of financial responsibility and decision-making. 
+
+The game consists of five days that are split into five rounds representing different periods of the day. The user starts at day 1 with a set amount of money. During every round, except the third, the user must choose exactly one activity. These activities include restocking, hiring, firing, changing prices, saving, or paying outstanding debts. The third round is dedicated to operating the shop, during which employees sell available items to customers. When a user chooses to restock, hire, fire, or change prices, they can choose which item/person/supplier to do it to/with (e.g. amongst 5 employees, they can fire the employee named "Bob"). 
+
+At the end of each day, the user must pay expenses associated with running the shop and maintaining personal needs such as electricity bills and groceries. If the user remains in debt for three consecutive days, the game ends. Otherwise, they continue to manage the shop until the game is completed.
+
 
 The game is expected to output the following:
 
