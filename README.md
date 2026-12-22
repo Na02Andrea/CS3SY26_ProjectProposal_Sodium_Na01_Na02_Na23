@@ -3,11 +3,10 @@
 
 ## Project Proposal Template:
 cvbbbc
-### Project Title or Name of the Application	: Shart Simulator
+### Project Title or Name of the Application	: [program name]
 ### Section			   	      : 9-Sodium
 ### Group Members			    : Abrojena, Ancheta, Santos
-### Date (Proposal Date)  : Nov 5, 2026
-fdfhdfhfshsdhfhhtrthdfh
+### Date (Proposal Date)  : December 22, 2026
 ### Project Description:
 
 - A brief summary of the project description and the need for it.
@@ -20,121 +19,54 @@ fdfhdfhfshsdhfhhtrthdfh
 
 - - -
 
-"Shart Simulator" will be a game based on Cookie Clicker (by Orteil and Opti) about clicking on Shart, which increases your number of Shartcoins. You can use your Shartcoins to buy upgrades (like an increase in Sharts per Click, instant increase in Shartcoins, automatic Sharts per second, etc), or different types of sharts with different superpowers in the ShartShop. The goal of the game is to collect as much Sharts and earn as much Shartcoins as you can.
+will be a game where the user can simulate running a shop. It follows the narrative of a person who is left to manage their friend's shop for 5 days while the friend is away on vacation. Throughout this period, the player has to manage personal expenses and balance business operations to avoid being in debt. The game aims to provide an interactive and entertaining environment where players can experience managing finances through simulation. Through it, players can develop an understanding of financial responsibility and decision-making. The game consists of five days that are split into five rounds representing different periods of the day. The user starts at day 1 with a set amount of money. During every round, except the third, the user must choose exactly one activity. These activities include restocking, hiring, firing, changing prices, saving, or paying outstanding debts. The third round is dedicated to operating the shop, during which employees sell available items to customers. When a user chooses to restock, hire, fire, or change prices, they can choose which item/person/supplier to do it to/with (e.g. amongst 5 employees, they can fire the employee named "Bob"). At the end of each day, the user must pay expenses associated with running the shop and maintaining personal needs such as electricity bills and groceries. If the user remains in debt for three consecutive days, the game ends. Otherwise, they continue to manage the shop until the game is completed.
 
-We would like to be honest and say that our project is primarily for the use of entertainment. The concept of "shart simulator" is funny despite the poop-theme. It might be weird, but that can be attractive to the right audience. The target audience for this game are gamers. The general need for this is mainly for entertainment or stimulation. Though, this application aims to cure the problem of boredom and lack of inspiration. It can teach users facts about feces and why it is very important in the field of STEM, as gross as it sounds like. This would be especially helpful to scholars of STEM.
+The game is expected to output the following:
 
-Below are the following classes, attributes, and functions:
+The user’s current balance, savings, and debt
+The shop’s available inventory, item prices, and quantities
+The shop’s current employees and their salaries
+Revenue generated
+The user’s current day, round, and personal expenses.
+The game’s final outcome based on player’s financial performance
 
+Game class - manages overall progression and execution of the simulation. Its attributes is_running, current_user, current_round, max_rounds, current_day, and max_days keep track of the game’s current state, which includes the active player and the remaining rounds and days.
 
+Its methods, start_game(), next_round(), next_day(), and check_game_over(), control the progression of the simulation and determine when gameplay should end.
 
+User class - represents the player responsible for managing the shop and making decisions. Its attributes include the player’s name, balance, savings, debt, personal expenses, shop expenses, and debt status.
 
-class User ATTRIBUTES:
+Its methods, restock(), hire(), fire(), change_price(), save_money(), and pay_debt(), allow the player to perform different activities throughout the game.
 
--name
+Shop class - represents the business managed by the player. Its attributes include the shop’s name, operational status, owner, list of employees, list of stock items, total revenue, and total expenses.
 
-+lifetime_shartcoins
+Its methods, hire_employee(), fire_employee(), add_stock(), remove_stock(), calculate_daily_sales(), calculate_expenses(), and calculate_profit(), manage the shop.
 
-+current_no_of_shartcoins
+Employee class - represents the workers hired to assist with shop operations. Its attributes include name, work_status, and salary, which describe each employee’s identity, employment status, and compensation.
 
--shart_equipped
+Its methods, sell_to_customers() and boost_sales(), represent the employee's role in generating sales.
 
-+current_spc*
+StockItem class - represents the products available for purchase in the shop. Its attributes include name, item_price, quantity, and total_sold.
 
--list_of_achievements
+Its methods, restock(), sell(), check_quantity(), calculate_stock_value(), and is_available(), manage the product's inventory and availability.
 
-+list_of_sharts_owned
+Customer class - represents the customers who purchase products during the shop’s operation period. Its attributes include customer_id, list_of_preferred_items, and purchase_quantity.
 
-+list_of_upgrades
+Its methods, choose_item() and buy_item(), allow customers to select products and attempt purchases.
 
-*spc = shartcoins per click
+The Game and User classes have a one-to-one association where each game session manages one active user, represented by current_user attribute. The User and Shop classes have one-to-one association since each user manages exactly one shop and the shop maintains a reference to its manager through owner attribute. The Shop and Employee classes have a one-to-many aggregation relationship as a shop can have zero or more employees with each employee belonging to one shop at a time. The Shop and StockItem classes have a one-to-many aggregation relationship, where the shop maintains a collection of zero or more stock items. The Shop and Customer have a one-to-many association as a shop can serve multiple customers while customers interact with the shop to purchase products. Lastly, the Customer and StockItem classes have a many-to-many association, as multiple customers may prefer the same product, while each customer can have many preferred products.
 
-
-
-
-class User FUNCTIONS:
-
--access_shartshop()
-
-+change_shart_equipped()
-
-+change_name()
-
-
-
-
-class ShartShop ATTRIBUTES:
-
--list_of_upgrades_to_buy
-
--list_of_sharts_to_buy
-
-
-
-
-class ShartShop FUNCTIONS:
-
-+purchase()
-
-+get_list_of_upgrades_to_buy()
-
-+set_list_of_upgrades_to_buy()
-
-+get_list_of_sharts_to_buy()
-
-+set_list_of_sharts_to_buy()
-
-*User can purchase Upgrades and Sharts from the ShartShop, and it will be taken into effect and added to the User's respective list
-
-
-
-
-class GeneralUpgrades ATTRIBUTES:
-
--upgrade_name
-
--tier_powers
-
-*different upgrade variants will be inherited from GeneralUpgrade but will have their own upgrade_name and tier_powers
-
-*List of upgrades [tiers 1-5]: additional shartcoins per click (1 shartcoin at tier 1) (increases by 1 per tier bought), shartcoins boost (6 seconds) (increases by 1 second each tier bought), autoshart (no autoshart at tier 1) (1 second interval) (decreases by 0.15 seconds per tier bought)
-
-
-
-
-class General_Shart ATTRIBUTES:
-
--shart_name
-
--shart_superpower
-
-
-
-
-class GeneralShart FUNCTIONS:
-
-+enter_sim_gamemode()
-
-*different Shart variants will be inherited from GeneralShart but will have their own shart_name and shart_superpower
+The target audience for this application are aspiring entrepreneurs and gamers as this application is designed with entertainment, experience, and education in mind.
 
 <img width="1686" height="483" alt="image" src="https://github.com/user-attachments/assets/aec93497-a8a1-4473-b7c4-ec48b9c9f7ef" />
 
-
-
-
-
-**Sample class Diagram from https://static.visual-paradigm.com/web/images/tutorials/class-diagram-tutorial/01-class-diagram-example.png:**
-
-![Sample Diagram](https://static.visual-paradigm.com/web/images/tutorials/class-diagram-tutorial/01-class-diagram-example.png)
-
 ### Goals:
 
-Describe the long term outcomes of your project followed by a couple of objectives to meet the goals stated in this paragraph
+Long-term outcomes of our project include developing an interactive program that introduces users to fundamental principles of financial management, and to encourage responsible financial decision-making and develop a basic understanding of business operations through engaging gameplay experience.
 
-Long-term outcomes of our project include is to inspire the youth on how investing works and demonstrate how money works through entertainment. Another is to highlight the importance of waste in the STEM field and to demonstrate why.
+Objective 1: Develop an engaging shop management simulation that allows users to experience challenges of running a business.
+Objective 2: Introduce users to basic financial management by using concepts such as budgeting, saving, and managing debts.
+Objective 3: Provide aspiring entrepreneurs with a simplified simulation of business operations, allowing them to practice making decisions related to management, pricing, and daily expenses before exploring real-world entrepreneurship.
 
-- Objective 1: Demonstrate how money and investing works to the youth.
-- Objective 2: Highlight the importance of waste in the STEM field to scholars.
-- Objective 3: Remain as a source of entertainment for people who like playing simulators.
 
 [Click here for Rubrics and Sample projects](https://docs.google.com/document/d/1xKd1CqK6DcNWS2_oJPBNtY5n3I3Hqiw8FY3W295Iqfk/edit?usp=sharing)
