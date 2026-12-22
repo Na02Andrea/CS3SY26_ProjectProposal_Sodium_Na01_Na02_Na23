@@ -71,6 +71,7 @@ The target audience for this application are aspiring entrepreneurs and gamers a
 
 link to class diagram:
 https://drive.google.com/file/d/19Oe6x-M1H34ODVzIEw4E8MR5fxn6NpCu/view?usp=drivesdk
+
 Note - other methods in the class diagram not mentioned in the project description function more as buttons in the game visually.
 
 ### Goals:
