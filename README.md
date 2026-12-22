@@ -70,7 +70,7 @@ The Game and User classes have a one-to-one association where each game session 
 
 The target audience for this application are aspiring entrepreneurs and gamers as this application is designed with entertainment, experience, and education in mind.
 
-
+https://drive.google.com/file/d/19Oe6x-M1H34ODVzIEw4E8MR5fxn6NpCu/view?usp=drivesdk
 
 ### Goals:
 
