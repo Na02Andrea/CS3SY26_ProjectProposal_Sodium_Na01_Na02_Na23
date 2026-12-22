@@ -45,7 +45,7 @@ Game class - manages overall progression and execution of the simulation. Its at
 
 Its methods, start_game(), next_round(), next_day(), and check_game_over(), control the progression of the simulation and determine when gameplay should end.
 
-User class - represents the player responsible for managing the shop and making decisions. Its attributes include the player’s name, balance, savings, debt, personal expenses, shop expenses, and debt status.
+User class - represents the player responsible for managing the shop and making decisions. Its attributes include the player’s name, balance, savings, debt, personal expenses, shop expenses, days in debt, and debt status.
 
 Its methods, restock(), hire(), fire(), change_price(), save_money(), and pay_debt(), choose_action(), allow the player to perform different activities throughout the game.
 
